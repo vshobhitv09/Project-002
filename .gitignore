@@ -1,5 +1,8 @@
 # Local .terraform directories
 .terraform/
+dsds
+.dsds/
+dsds/
 
 # .tfstate files
 *.tfstate
